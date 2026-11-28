@@ -1,7 +1,7 @@
 {
   "source": "cloud",
   "range": "month",
-  "updatedAt": "2026-11-28T21:31:11.101Z",
+  "updatedAt": "2026-11-28T21:36:13.989Z",
   "summary": {
     "temp": {
       "high": 16,
@@ -13,7 +13,7 @@
       "low": 54,
       "avg": 85
     },
-    "rainTotalMm": 61.5,
+    "rainTotalMm": 65.5,
     "solarHighWm2": 416.1,
     "wind": {
       "high": 6.1,
@@ -1978,6 +1978,17 @@
       "windDirDeg": 248,
       "wm2": 27.4,
       "rainMm": 4.9
+    },
+    {
+      "t": "2026-11-28T16:00:00.000Z",
+      "tempC": 9,
+      "humidity": 93,
+      "pressureHpa": 1001.6,
+      "windMs": 0.3,
+      "gustMs": 3.1,
+      "windDirDeg": 234,
+      "wm2": 0.6,
+      "rainMm": 4
     }
   ]
 }
