@@ -1,7 +1,7 @@
 {
   "source": "cloud",
   "range": "month",
-  "updatedAt": "2026-12-02T03:55:37.476Z",
+  "updatedAt": "2026-12-02T04:00:40.878Z",
   "summary": {
     "temp": {
       "high": 12.8,
@@ -13,7 +13,7 @@
       "low": 54,
       "avg": 86
     },
-    "rainTotalMm": 81.5,
+    "rainTotalMm": 81.2,
     "solarHighWm2": 416.1,
     "wind": {
       "high": 6.1,
@@ -21,17 +21,6 @@
     }
   },
   "points": [
-    {
-      "t": "2026-11-02T04:00:00.000Z",
-      "tempC": 7.2,
-      "humidity": 88,
-      "pressureHpa": 1022.5,
-      "windMs": 0.1,
-      "gustMs": 2.6,
-      "windDirDeg": 80,
-      "wm2": 22.8,
-      "rainMm": 0
-    },
     {
       "t": "2026-11-02T08:00:00.000Z",
       "tempC": 9.2,
@@ -41,7 +30,7 @@
       "gustMs": 2,
       "windDirDeg": 65,
       "wm2": 394.9,
-      "rainMm": 0.3
+      "rainMm": 0
     },
     {
       "t": "2026-11-02T12:00:00.000Z",
