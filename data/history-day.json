@@ -1,7 +1,7 @@
 {
   "source": "cloud",
   "range": "day",
-  "updatedAt": "2026-12-02T15:15:44.844Z",
+  "updatedAt": "2026-12-02T15:20:41.748Z",
   "summary": {
     "temp": {
       "high": 13.1,
@@ -13,7 +13,7 @@
       "low": 90,
       "avg": 93
     },
-    "rainTotalMm": 10.2,
+    "rainTotalMm": 10.7,
     "solarHighWm2": 49.1,
     "wind": {
       "high": 4.6,
@@ -682,17 +682,6 @@
       "rainMm": 0
     },
     {
-      "t": "2026-12-02T05:00:00.000Z",
-      "tempC": 12.4,
-      "humidity": 94,
-      "pressureHpa": 1005.9,
-      "windMs": 0.4,
-      "gustMs": 1,
-      "windDirDeg": 178,
-      "wm2": 0,
-      "rainMm": 0
-    },
-    {
       "t": "2026-12-02T05:05:00.000Z",
       "tempC": 12.4,
       "humidity": 94,
@@ -1009,6 +998,17 @@
       "gustMs": 1.5,
       "windDirDeg": 261,
       "wm2": 0.1,
+      "rainMm": 0
+    },
+    {
+      "t": "2026-12-02T07:30:00.000Z",
+      "tempC": 12.2,
+      "humidity": 93,
+      "pressureHpa": 1006.7,
+      "windMs": 0.3,
+      "gustMs": 2.6,
+      "windDirDeg": 272,
+      "wm2": 0.2,
       "rainMm": 0
     },
     {
@@ -1342,26 +1342,15 @@
       "rainMm": 0
     },
     {
-      "t": "2026-12-02T10:05:00.000Z",
-      "tempC": 12.4,
-      "humidity": 93,
-      "pressureHpa": 1007.7,
-      "windMs": 0.5,
-      "gustMs": 2,
-      "windDirDeg": 240,
-      "wm2": 48.2,
-      "rainMm": 0.3
-    },
-    {
       "t": "2026-12-02T10:10:00.000Z",
       "tempC": 12.4,
       "humidity": 94,
       "pressureHpa": 1007.8,
-      "windMs": 0.4,
+      "windMs": 0.5,
       "gustMs": 2,
       "windDirDeg": 236,
       "wm2": 49.1,
-      "rainMm": 0
+      "rainMm": 0.3
     },
     {
       "t": "2026-12-02T10:15:00.000Z",
@@ -2000,6 +1989,17 @@
       "windDirDeg": 51,
       "wm2": 4.6,
       "rainMm": 0.3
+    },
+    {
+      "t": "2026-12-02T15:05:00.000Z",
+      "tempC": 9.3,
+      "humidity": 94,
+      "pressureHpa": 1010.1,
+      "windMs": 0.1,
+      "gustMs": 0.5,
+      "windDirDeg": 82,
+      "wm2": 3.2,
+      "rainMm": 0.5
     }
   ]
 }
