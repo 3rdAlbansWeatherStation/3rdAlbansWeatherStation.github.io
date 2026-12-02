@@ -1,7 +1,7 @@
 {
   "source": "cloud",
   "range": "day",
-  "updatedAt": "2026-12-02T04:25:35.885Z",
+  "updatedAt": "2026-12-02T04:30:37.393Z",
   "summary": {
     "temp": {
       "high": 12.7,
@@ -590,6 +590,17 @@
       "windMs": 0.2,
       "gustMs": 2,
       "windDirDeg": 22,
+      "wm2": 0,
+      "rainMm": 0
+    },
+    {
+      "t": "2026-12-02T04:20:00.000Z",
+      "tempC": 12.5,
+      "humidity": 92,
+      "pressureHpa": 1005.6,
+      "windMs": 0.5,
+      "gustMs": 2,
+      "windDirDeg": 202,
       "wm2": 0,
       "rainMm": 0
     }
