@@ -1,7 +1,7 @@
 {
   "source": "cloud",
   "station": "3rd Albans Weather",
-  "updatedAt": "2026-12-02T17:20:36.369Z",
+  "updatedAt": "2026-12-02T17:25:36.564Z",
   "outdoor": {
     "tempC": 8.2,
     "humidity": 93,
@@ -10,26 +10,26 @@
   },
   "indoor": {
     "tempC": 20.8,
-    "humidity": 62
+    "humidity": 61
   },
   "wind": {
-    "speedMs": 1,
-    "gustMs": 2.6,
-    "directionDeg": 66,
+    "speedMs": 0,
+    "gustMs": 1,
+    "directionDeg": 80,
     "dayMaxMs": null
   },
   "rain": {
     "rateMm": 3,
-    "eventMm": 31,
+    "eventMm": 31.2,
     "hourMm": 3.3,
-    "dailyMm": 18.1,
-    "weekMm": 33.3,
-    "monthMm": 26.7,
-    "yearMm": 172
+    "dailyMm": 18.3,
+    "weekMm": 33.5,
+    "monthMm": 26.9,
+    "yearMm": 172.2
   },
   "pressure": {
-    "absHpa": 1011.6,
-    "relHpa": 1011.6
+    "absHpa": 1011.7,
+    "relHpa": 1011.7
   },
   "solar": {
     "uvi": 0,
