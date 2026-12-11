@@ -1,24 +1,36 @@
 {
   "source": "cloud",
   "range": "day",
-  "updatedAt": "2026-12-11T00:05:45.701Z",
+  "updatedAt": "2026-12-11T00:10:48.135Z",
   "summary": {
     "temp": {
-      "high": null,
-      "low": null,
-      "avg": null
+      "high": 7.8,
+      "low": 7.8,
+      "avg": 7.8
     },
     "humidity": {
-      "high": null,
-      "low": null,
-      "avg": null
+      "high": 91,
+      "low": 91,
+      "avg": 91
     },
-    "rainTotalMm": null,
+    "rainTotalMm": 0,
+    "solarHighWm2": 0,
     "wind": {
-      "high": null,
-      "avg": null
+      "high": 2,
+      "avg": 0.6
     }
   },
-  "points": [],
-  "note": "Cloud history is empty for this range (station may be newly online)."
+  "points": [
+    {
+      "t": "2026-12-11T00:00:00.000Z",
+      "tempC": 7.8,
+      "humidity": 91,
+      "pressureHpa": 1001,
+      "windMs": 0.6,
+      "gustMs": 2,
+      "windDirDeg": 68,
+      "wm2": 0,
+      "rainMm": 0
+    }
+  ]
 }
