@@ -1,12 +1,12 @@
 {
   "source": "cloud",
   "range": "day",
-  "updatedAt": "2026-12-13T15:20:41.341Z",
+  "updatedAt": "2026-12-13T15:25:37.013Z",
   "summary": {
     "temp": {
       "high": 10.6,
       "low": 5.1,
-      "avg": 8.1
+      "avg": 8
     },
     "humidity": {
       "high": 94,
@@ -517,17 +517,6 @@
       "rainMm": 0
     },
     {
-      "t": "2026-12-13T03:45:00.000Z",
-      "tempC": 7.2,
-      "humidity": 84,
-      "pressureHpa": 1001,
-      "windMs": 0,
-      "gustMs": 0.5,
-      "windDirDeg": 58,
-      "wm2": 0,
-      "rainMm": 0
-    },
-    {
       "t": "2026-12-13T03:50:00.000Z",
       "tempC": 7,
       "humidity": 84,
@@ -678,6 +667,17 @@
       "windMs": 0,
       "gustMs": 0.5,
       "windDirDeg": 249,
+      "wm2": 0,
+      "rainMm": 0
+    },
+    {
+      "t": "2026-12-13T05:00:00.000Z",
+      "tempC": 5.5,
+      "humidity": 91,
+      "pressureHpa": 1001.4,
+      "windMs": 0,
+      "gustMs": 0,
+      "windDirDeg": 259,
       "wm2": 0,
       "rainMm": 0
     },
@@ -1012,17 +1012,6 @@
       "rainMm": 0
     },
     {
-      "t": "2026-12-13T07:35:00.000Z",
-      "tempC": 6.9,
-      "humidity": 85,
-      "pressureHpa": 1003.3,
-      "windMs": 0,
-      "gustMs": 0,
-      "windDirDeg": 243,
-      "wm2": 0.2,
-      "rainMm": 0
-    },
-    {
       "t": "2026-12-13T07:40:00.000Z",
       "tempC": 6.8,
       "humidity": 85,
@@ -1342,14 +1331,25 @@
       "rainMm": 0
     },
     {
+      "t": "2026-12-13T10:05:00.000Z",
+      "tempC": 8,
+      "humidity": 82,
+      "pressureHpa": 1004.4,
+      "windMs": 0,
+      "gustMs": 1.5,
+      "windDirDeg": 35,
+      "wm2": 54.4,
+      "rainMm": 0
+    },
+    {
       "t": "2026-12-13T10:10:00.000Z",
       "tempC": 8.1,
       "humidity": 82,
       "pressureHpa": 1004.4,
       "windMs": 0,
-      "gustMs": 1.5,
+      "gustMs": 0.5,
       "windDirDeg": 66,
-      "wm2": 54.4,
+      "wm2": 53.8,
       "rainMm": 0
     },
     {
@@ -1507,25 +1507,14 @@
       "rainMm": 0
     },
     {
-      "t": "2026-12-13T11:25:00.000Z",
-      "tempC": 8.6,
-      "humidity": 80,
-      "pressureHpa": 1004.8,
-      "windMs": 0.1,
-      "gustMs": 1.5,
-      "windDirDeg": 169,
-      "wm2": 87.5,
-      "rainMm": 0
-    },
-    {
       "t": "2026-12-13T11:30:00.000Z",
       "tempC": 8.6,
       "humidity": 80,
       "pressureHpa": 1004.9,
-      "windMs": 0,
-      "gustMs": 1,
+      "windMs": 0.1,
+      "gustMs": 1.5,
       "windDirDeg": 234,
-      "wm2": 84.7,
+      "wm2": 87.5,
       "rainMm": 0
     },
     {
@@ -1999,6 +1988,17 @@
       "gustMs": 1,
       "windDirDeg": 259,
       "wm2": 15,
+      "rainMm": 0
+    },
+    {
+      "t": "2026-12-13T15:10:00.000Z",
+      "tempC": 8.2,
+      "humidity": 79,
+      "pressureHpa": 1005.6,
+      "windMs": 0,
+      "gustMs": 0.5,
+      "windDirDeg": 258,
+      "wm2": 12.7,
       "rainMm": 0
     }
   ]
