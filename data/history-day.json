@@ -1,7 +1,7 @@
 {
   "source": "cloud",
   "range": "day",
-  "updatedAt": "2026-12-14T15:15:37.542Z",
+  "updatedAt": "2026-12-14T15:20:32.599Z",
   "summary": {
     "temp": {
       "high": 11.2,
@@ -682,22 +682,11 @@
       "rainMm": 0
     },
     {
-      "t": "2026-12-14T05:00:00.000Z",
-      "tempC": 7.6,
-      "humidity": 87,
-      "pressureHpa": 1005.9,
-      "windMs": 0.1,
-      "gustMs": 1,
-      "windDirDeg": 261,
-      "wm2": 0,
-      "rainMm": 0
-    },
-    {
       "t": "2026-12-14T05:05:00.000Z",
       "tempC": 7.7,
       "humidity": 87,
       "pressureHpa": 1005.8,
-      "windMs": 0,
+      "windMs": 0.1,
       "gustMs": 1,
       "windDirDeg": 142,
       "wm2": 0,
@@ -1012,12 +1001,23 @@
       "rainMm": 0
     },
     {
+      "t": "2026-12-14T07:30:00.000Z",
+      "tempC": 8.5,
+      "humidity": 87,
+      "pressureHpa": 1005.8,
+      "windMs": 0.2,
+      "gustMs": 1.5,
+      "windDirDeg": 234,
+      "wm2": 0.1,
+      "rainMm": 0
+    },
+    {
       "t": "2026-12-14T07:35:00.000Z",
       "tempC": 8.5,
       "humidity": 86,
       "pressureHpa": 1005.8,
-      "windMs": 0.2,
-      "gustMs": 1.5,
+      "windMs": 0,
+      "gustMs": 0.5,
       "windDirDeg": 92,
       "wm2": 0.1,
       "rainMm": 0
@@ -1342,25 +1342,14 @@
       "rainMm": 0
     },
     {
-      "t": "2026-12-14T10:05:00.000Z",
+      "t": "2026-12-14T10:10:00.000Z",
       "tempC": 10.2,
       "humidity": 84,
       "pressureHpa": 1006.8,
       "windMs": 0.3,
       "gustMs": 1,
-      "windDirDeg": 202,
-      "wm2": 49.3,
-      "rainMm": 0
-    },
-    {
-      "t": "2026-12-14T10:10:00.000Z",
-      "tempC": 10.2,
-      "humidity": 84,
-      "pressureHpa": 1006.8,
-      "windMs": 0.2,
-      "gustMs": 1,
       "windDirDeg": 317,
-      "wm2": 49.1,
+      "wm2": 49.3,
       "rainMm": 0
     },
     {
@@ -1999,6 +1988,17 @@
       "gustMs": 2,
       "windDirDeg": 261,
       "wm2": 12.2,
+      "rainMm": 0
+    },
+    {
+      "t": "2026-12-14T15:05:00.000Z",
+      "tempC": 11.2,
+      "humidity": 80,
+      "pressureHpa": 1006,
+      "windMs": 0.2,
+      "gustMs": 2,
+      "windDirDeg": 13,
+      "wm2": 11.8,
       "rainMm": 0
     }
   ]
