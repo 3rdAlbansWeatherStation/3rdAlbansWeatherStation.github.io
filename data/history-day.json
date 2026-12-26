@@ -1,7 +1,7 @@
 {
   "source": "cloud",
   "range": "day",
-  "updatedAt": "2026-12-26T15:15:26.723Z",
+  "updatedAt": "2026-12-26T15:20:26.831Z",
   "summary": {
     "temp": {
       "high": 12,
@@ -682,23 +682,12 @@
       "rainMm": 0
     },
     {
-      "t": "2026-12-26T05:00:00.000Z",
-      "tempC": 11.1,
-      "humidity": 92,
-      "pressureHpa": 1010.2,
-      "windMs": 0.4,
-      "gustMs": 3.1,
-      "windDirDeg": 277,
-      "wm2": 0,
-      "rainMm": 0
-    },
-    {
       "t": "2026-12-26T05:05:00.000Z",
       "tempC": 11,
       "humidity": 93,
       "pressureHpa": 1010.2,
       "windMs": 0.6,
-      "gustMs": 2.6,
+      "gustMs": 3.1,
       "windDirDeg": 332,
       "wm2": 0,
       "rainMm": 0.2
@@ -1008,6 +997,17 @@
       "windMs": 0.6,
       "gustMs": 4.6,
       "windDirDeg": 291,
+      "wm2": 0,
+      "rainMm": 0
+    },
+    {
+      "t": "2026-12-26T07:30:00.000Z",
+      "tempC": 11.1,
+      "humidity": 85,
+      "pressureHpa": 1009,
+      "windMs": 0.4,
+      "gustMs": 3.1,
+      "windDirDeg": 288,
       "wm2": 0,
       "rainMm": 0
     },
@@ -1342,25 +1342,14 @@
       "rainMm": 0
     },
     {
-      "t": "2026-12-26T10:05:00.000Z",
-      "tempC": 11.7,
-      "humidity": 80,
-      "pressureHpa": 1007.3,
-      "windMs": 1.1,
-      "gustMs": 3.6,
-      "windDirDeg": 233,
-      "wm2": 58,
-      "rainMm": 0
-    },
-    {
       "t": "2026-12-26T10:10:00.000Z",
       "tempC": 11.7,
       "humidity": 79,
       "pressureHpa": 1007.2,
-      "windMs": 0.6,
-      "gustMs": 3.1,
+      "windMs": 1.1,
+      "gustMs": 3.6,
       "windDirDeg": 203,
-      "wm2": 54.5,
+      "wm2": 58,
       "rainMm": 0
     },
     {
@@ -1999,6 +1988,17 @@
       "gustMs": 2.6,
       "windDirDeg": 285,
       "wm2": 3.8,
+      "rainMm": 0
+    },
+    {
+      "t": "2026-12-26T15:05:00.000Z",
+      "tempC": 11.1,
+      "humidity": 85,
+      "pressureHpa": 999.7,
+      "windMs": 0.9,
+      "gustMs": 3.6,
+      "windDirDeg": 234,
+      "wm2": 3.3,
       "rainMm": 0
     }
   ]
