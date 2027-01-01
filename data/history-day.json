@@ -1,7 +1,7 @@
 {
   "source": "cloud",
   "range": "day",
-  "updatedAt": "2027-01-01T02:00:50.475Z",
+  "updatedAt": "2027-01-01T02:05:45.964Z",
   "summary": {
     "temp": {
       "high": 2.9,
@@ -271,6 +271,17 @@
       "windMs": 0,
       "gustMs": 0.5,
       "windDirDeg": 210,
+      "wm2": 0,
+      "rainMm": 0
+    },
+    {
+      "t": "2027-01-01T01:55:00.000Z",
+      "tempC": 1,
+      "humidity": 87,
+      "pressureHpa": 983.9,
+      "windMs": 0,
+      "gustMs": 0.5,
+      "windDirDeg": 201,
       "wm2": 0,
       "rainMm": 0
     }
